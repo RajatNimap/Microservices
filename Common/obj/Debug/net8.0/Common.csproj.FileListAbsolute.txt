@@ -1,0 +1,11 @@
+C:\Projects\MicroServices\Common\bin\Debug\net8.0\Common.deps.json
+C:\Projects\MicroServices\Common\bin\Debug\net8.0\Common.dll
+C:\Projects\MicroServices\Common\bin\Debug\net8.0\Common.pdb
+C:\Projects\MicroServices\Common\obj\Debug\net8.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\MicroServices\Common\obj\Debug\net8.0\Common.AssemblyInfoInputs.cache
+C:\Projects\MicroServices\Common\obj\Debug\net8.0\Common.AssemblyInfo.cs
+C:\Projects\MicroServices\Common\obj\Debug\net8.0\Common.csproj.CoreCompileInputs.cache
+C:\Projects\MicroServices\Common\obj\Debug\net8.0\Common.dll
+C:\Projects\MicroServices\Common\obj\Debug\net8.0\refint\Common.dll
+C:\Projects\MicroServices\Common\obj\Debug\net8.0\Common.pdb
+C:\Projects\MicroServices\Common\obj\Debug\net8.0\ref\Common.dll

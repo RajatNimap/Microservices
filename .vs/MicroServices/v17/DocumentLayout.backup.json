@@ -1,0 +1,755 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\MicroServices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{545E709A-EA55-4F6C-A9CE-79761229AE82}|EventBus\\EventBus.csproj|c:\\projects\\microservices\\eventbus\\events\\inmemoryeventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{545E709A-EA55-4F6C-A9CE-79761229AE82}|EventBus\\EventBus.csproj|solutionrelative:eventbus\\events\\inmemoryeventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{545E709A-EA55-4F6C-A9CE-79761229AE82}|EventBus\\EventBus.csproj|c:\\projects\\microservices\\eventbus\\commands\\commanddispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{545E709A-EA55-4F6C-A9CE-79761229AE82}|EventBus\\EventBus.csproj|solutionrelative:eventbus\\commands\\commanddispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{545E709A-EA55-4F6C-A9CE-79761229AE82}|EventBus\\EventBus.csproj|c:\\projects\\microservices\\eventbus\\events\\ieventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{545E709A-EA55-4F6C-A9CE-79761229AE82}|EventBus\\EventBus.csproj|solutionrelative:eventbus\\events\\ieventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|c:\\projects\\microservices\\productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|solutionrelative:productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|c:\\projects\\microservices\\productservice\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|solutionrelative:productservice\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|c:\\projects\\microservices\\productservice\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|solutionrelative:productservice\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|c:\\projects\\microservices\\productservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|solutionrelative:productservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|c:\\projects\\microservices\\productservice\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|solutionrelative:productservice\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|c:\\projects\\microservices\\productservice\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|solutionrelative:productservice\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|c:\\projects\\microservices\\productservice\\models\\createproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|solutionrelative:productservice\\models\\createproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|c:\\projects\\microservices\\productservice\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|solutionrelative:productservice\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|c:\\projects\\microservices\\productservice\\models\\updateproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|solutionrelative:productservice\\models\\updateproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|c:\\projects\\microservices\\productservice\\services\\inmemoryproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13050F32-D8DF-4E27-BB4A-D212DDAA8CFB}|ProductService\\ProductService.csproj|solutionrelative:productservice\\services\\inmemoryproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\abstractions\\icommanddispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\abstractions\\icommanddispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|c:\\projects\\microservices\\orderservices\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|solutionrelative:orderservices\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|c:\\projects\\microservices\\orderservices\\infrastructure\\inmemoryorderstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|solutionrelative:orderservices\\infrastructure\\inmemoryorderstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|c:\\projects\\microservices\\orderservices\\infrastructure\\iorderstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|solutionrelative:orderservices\\infrastructure\\iorderstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E1C619-C56C-453D-A442-ECB31DB5F456}|UserServices\\UserServices.csproj|c:\\projects\\microservices\\userservices\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E1C619-C56C-453D-A442-ECB31DB5F456}|UserServices\\UserServices.csproj|solutionrelative:userservices\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E1C619-C56C-453D-A442-ECB31DB5F456}|UserServices\\UserServices.csproj|c:\\projects\\microservices\\userservices\\service\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E1C619-C56C-453D-A442-ECB31DB5F456}|UserServices\\UserServices.csproj|solutionrelative:userservices\\service\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E1C619-C56C-453D-A442-ECB31DB5F456}|UserServices\\UserServices.csproj|c:\\projects\\microservices\\userservices\\userservices.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C4E1C619-C56C-453D-A442-ECB31DB5F456}|UserServices\\UserServices.csproj|solutionrelative:userservices\\userservices.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05347BC7-9F0D-4697-9CE6-88FE2D506E8E}|GateWay\\GateWay.csproj|c:\\projects\\microservices\\gateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05347BC7-9F0D-4697-9CE6-88FE2D506E8E}|GateWay\\GateWay.csproj|solutionrelative:gateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05347BC7-9F0D-4697-9CE6-88FE2D506E8E}|GateWay\\GateWay.csproj|c:\\projects\\microservices\\gateway\\gateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{05347BC7-9F0D-4697-9CE6-88FE2D506E8E}|GateWay\\GateWay.csproj|solutionrelative:gateway\\gateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|c:\\projects\\microservices\\orderservices\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|solutionrelative:orderservices\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\events\\iintegrationeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\events\\iintegrationeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\orders\\events\\inventoryreservationfailedintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\orders\\events\\inventoryreservationfailedintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\orders\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\orders\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\orders\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\orders\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\orders\\events\\paymentfailedintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\orders\\events\\paymentfailedintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\orders\\events\\paymentcompletedintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\orders\\events\\paymentcompletedintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\orders\\events\\orderstartedintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\orders\\events\\orderstartedintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\orders\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\orders\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\events\\iintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\events\\iintegrationevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\abstractions\\iqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\abstractions\\iqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\abstractions\\iquerydispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\abstractions\\iquerydispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\abstractions\\iquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\abstractions\\iquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\abstractions\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\abstractions\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|c:\\projects\\microservices\\sharedkernel\\abstractions\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{328B350E-0F10-4DBD-9593-1ABC92C59932}|SharedKernel\\SharedKernel.csproj|solutionrelative:sharedkernel\\abstractions\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|c:\\projects\\microservices\\orderservices\\orderservices.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|solutionrelative:orderservices\\orderservices.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|c:\\projects\\microservices\\orderservices\\infrastructure\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|solutionrelative:orderservices\\infrastructure\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E1C619-C56C-453D-A442-ECB31DB5F456}|UserServices\\UserServices.csproj|c:\\projects\\microservices\\userservices\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E1C619-C56C-453D-A442-ECB31DB5F456}|UserServices\\UserServices.csproj|solutionrelative:userservices\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4E1C619-C56C-453D-A442-ECB31DB5F456}|UserServices\\UserServices.csproj|c:\\projects\\microservices\\userservices\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4E1C619-C56C-453D-A442-ECB31DB5F456}|UserServices\\UserServices.csproj|solutionrelative:userservices\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|c:\\projects\\microservices\\orderservices\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1715306F-68FB-4E06-9571-A3C413F75376}|OrderServices\\OrderServices.csproj|solutionrelative:orderservices\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05347BC7-9F0D-4697-9CE6-88FE2D506E8E}|GateWay\\GateWay.csproj|c:\\projects\\microservices\\gateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{05347BC7-9F0D-4697-9CE6-88FE2D506E8E}|GateWay\\GateWay.csproj|solutionrelative:gateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InMemoryEventBus.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\EventBus\\Events\\InMemoryEventBus.cs",
+              "RelativeDocumentMoniker": "EventBus\\Events\\InMemoryEventBus.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\EventBus\\Events\\InMemoryEventBus.cs",
+              "RelativeToolTip": "EventBus\\Events\\InMemoryEventBus.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:16:54.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEventBus.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\EventBus\\Events\\IEventBus.cs",
+              "RelativeDocumentMoniker": "EventBus\\Events\\IEventBus.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\EventBus\\Events\\IEventBus.cs",
+              "RelativeToolTip": "EventBus\\Events\\IEventBus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:16:40.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CommandDispatcher.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\EventBus\\Commands\\CommandDispatcher.cs",
+              "RelativeDocumentMoniker": "EventBus\\Commands\\CommandDispatcher.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\EventBus\\Commands\\CommandDispatcher.cs",
+              "RelativeToolTip": "EventBus\\Commands\\CommandDispatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:16:35.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\ProductService\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ProductService\\WeatherForecast.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\ProductService\\WeatherForecast.cs",
+              "RelativeToolTip": "ProductService\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:14:27.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\ProductService\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ProductService\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\ProductService\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ProductService\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:12:35.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateProductRequest.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\ProductService\\Models\\CreateProductRequest.cs",
+              "RelativeDocumentMoniker": "ProductService\\Models\\CreateProductRequest.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\ProductService\\Models\\CreateProductRequest.cs",
+              "RelativeToolTip": "ProductService\\Models\\CreateProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:12:16.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\ProductService\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductService\\Models\\Product.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\ProductService\\Models\\Product.cs",
+              "RelativeToolTip": "ProductService\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:12:17.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\ProductService\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "ProductService\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\ProductService\\Services\\IProductService.cs",
+              "RelativeToolTip": "ProductService\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:12:10.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\ProductService\\Program.cs",
+              "RelativeDocumentMoniker": "ProductService\\Program.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\ProductService\\Program.cs",
+              "RelativeToolTip": "ProductService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:12:04.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\ProductService\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductService\\appsettings.json",
+              "ToolTip": "C:\\Projects\\MicroServices\\ProductService\\appsettings.json",
+              "RelativeToolTip": "ProductService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T11:41:21.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\ProductService\\Models\\ProductDto.cs",
+              "RelativeDocumentMoniker": "ProductService\\Models\\ProductDto.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\ProductService\\Models\\ProductDto.cs",
+              "RelativeToolTip": "ProductService\\Models\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:12:22.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateProductRequest.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\ProductService\\Models\\UpdateProductRequest.cs",
+              "RelativeDocumentMoniker": "ProductService\\Models\\UpdateProductRequest.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\ProductService\\Models\\UpdateProductRequest.cs",
+              "RelativeToolTip": "ProductService\\Models\\UpdateProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:12:25.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InMemoryProductService.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\ProductService\\Services\\InMemoryProductService.cs",
+              "RelativeDocumentMoniker": "ProductService\\Services\\InMemoryProductService.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\ProductService\\Services\\InMemoryProductService.cs",
+              "RelativeToolTip": "ProductService\\Services\\InMemoryProductService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:12:12.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IOrderStore.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\OrderServices\\Infrastructure\\IOrderStore.cs",
+              "RelativeDocumentMoniker": "OrderServices\\Infrastructure\\IOrderStore.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\OrderServices\\Infrastructure\\IOrderStore.cs",
+              "RelativeToolTip": "OrderServices\\Infrastructure\\IOrderStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:41:30.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InMemoryOrderStore.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\OrderServices\\Infrastructure\\InMemoryOrderStore.cs",
+              "RelativeDocumentMoniker": "OrderServices\\Infrastructure\\InMemoryOrderStore.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\OrderServices\\Infrastructure\\InMemoryOrderStore.cs",
+              "RelativeToolTip": "OrderServices\\Infrastructure\\InMemoryOrderStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:34:53.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\OrderServices\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OrderServices\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\OrderServices\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OrderServices\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:37:53.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICommandDispatcher.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\ICommandDispatcher.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Abstractions\\ICommandDispatcher.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\ICommandDispatcher.cs",
+              "RelativeToolTip": "SharedKernel\\Abstractions\\ICommandDispatcher.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:14.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\UserServices\\Service\\IUserService.cs",
+              "RelativeDocumentMoniker": "UserServices\\Service\\IUserService.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\UserServices\\Service\\IUserService.cs",
+              "RelativeToolTip": "UserServices\\Service\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:41:12.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "OrderServices",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\OrderServices\\OrderServices.csproj",
+              "RelativeDocumentMoniker": "OrderServices\\OrderServices.csproj",
+              "ToolTip": "C:\\Projects\\MicroServices\\OrderServices\\OrderServices.csproj",
+              "RelativeToolTip": "OrderServices\\OrderServices.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T11:35:04.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthServices.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\UserServices\\Service\\AuthServices.cs",
+              "RelativeDocumentMoniker": "UserServices\\Service\\AuthServices.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\UserServices\\Service\\AuthServices.cs",
+              "RelativeToolTip": "UserServices\\Service\\AuthServices.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:41:08.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserServices",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\UserServices\\UserServices.csproj",
+              "RelativeDocumentMoniker": "UserServices\\UserServices.csproj",
+              "ToolTip": "C:\\Projects\\MicroServices\\UserServices\\UserServices.csproj",
+              "RelativeToolTip": "UserServices\\UserServices.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T11:40:56.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GateWay",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\GateWay\\GateWay.csproj",
+              "RelativeDocumentMoniker": "GateWay\\GateWay.csproj",
+              "ToolTip": "C:\\Projects\\MicroServices\\GateWay\\GateWay.csproj",
+              "RelativeToolTip": "GateWay\\GateWay.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T11:38:46.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IIntegrationEventHandler.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Events\\IIntegrationEventHandler.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Events\\IIntegrationEventHandler.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Events\\IIntegrationEventHandler.cs",
+              "RelativeToolTip": "SharedKernel\\Events\\IIntegrationEventHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:29.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\OrderServices\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "OrderServices\\WeatherForecast.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\OrderServices\\WeatherForecast.cs",
+              "RelativeToolTip": "OrderServices\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:17:22.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\GateWay\\Program.cs",
+              "RelativeDocumentMoniker": "GateWay\\Program.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\GateWay\\Program.cs",
+              "RelativeToolTip": "GateWay\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:10:20.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "InventoryReservationFailedIntegrationEvent.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\Events\\InventoryReservationFailedIntegrationEvent.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Orders\\Events\\InventoryReservationFailedIntegrationEvent.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\Events\\InventoryReservationFailedIntegrationEvent.cs",
+              "RelativeToolTip": "SharedKernel\\Orders\\Events\\InventoryReservationFailedIntegrationEvent.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:41.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Orders\\OrderStatus.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\OrderStatus.cs",
+              "RelativeToolTip": "SharedKernel\\Orders\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:37.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\OrderDto.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Orders\\OrderDto.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\OrderDto.cs",
+              "RelativeToolTip": "SharedKernel\\Orders\\OrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:34.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PaymentFailedIntegrationEvent.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\Events\\PaymentFailedIntegrationEvent.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Orders\\Events\\PaymentFailedIntegrationEvent.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\Events\\PaymentFailedIntegrationEvent.cs",
+              "RelativeToolTip": "SharedKernel\\Orders\\Events\\PaymentFailedIntegrationEvent.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:36:33.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PaymentCompletedIntegrationEvent.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\Events\\PaymentCompletedIntegrationEvent.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Orders\\Events\\PaymentCompletedIntegrationEvent.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\Events\\PaymentCompletedIntegrationEvent.cs",
+              "RelativeToolTip": "SharedKernel\\Orders\\Events\\PaymentCompletedIntegrationEvent.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:50.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OrderStartedIntegrationEvent.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\Events\\OrderStartedIntegrationEvent.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Orders\\Events\\OrderStartedIntegrationEvent.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\Events\\OrderStartedIntegrationEvent.cs",
+              "RelativeToolTip": "SharedKernel\\Orders\\Events\\OrderStartedIntegrationEvent.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:45.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CreateOrderRequest.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\CreateOrderRequest.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Orders\\CreateOrderRequest.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Orders\\CreateOrderRequest.cs",
+              "RelativeToolTip": "SharedKernel\\Orders\\CreateOrderRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:32.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IIntegrationEvent.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Events\\IIntegrationEvent.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Events\\IIntegrationEvent.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Events\\IIntegrationEvent.cs",
+              "RelativeToolTip": "SharedKernel\\Events\\IIntegrationEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:27.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IQueryHandler.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\IQueryHandler.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Abstractions\\IQueryHandler.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\IQueryHandler.cs",
+              "RelativeToolTip": "SharedKernel\\Abstractions\\IQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:22.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IQueryDispatcher.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\IQueryDispatcher.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Abstractions\\IQueryDispatcher.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\IQueryDispatcher.cs",
+              "RelativeToolTip": "SharedKernel\\Abstractions\\IQueryDispatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:20.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IQuery.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\IQuery.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Abstractions\\IQuery.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\IQuery.cs",
+              "RelativeToolTip": "SharedKernel\\Abstractions\\IQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:19.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ICommandHandler.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\ICommandHandler.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Abstractions\\ICommandHandler.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\ICommandHandler.cs",
+              "RelativeToolTip": "SharedKernel\\Abstractions\\ICommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:16.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ICommand.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\ICommand.cs",
+              "RelativeDocumentMoniker": "SharedKernel\\Abstractions\\ICommand.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\SharedKernel\\Abstractions\\ICommand.cs",
+              "RelativeToolTip": "SharedKernel\\Abstractions\\ICommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:35:13.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\OrderServices\\Infrastructure\\Order.cs",
+              "RelativeDocumentMoniker": "OrderServices\\Infrastructure\\Order.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\OrderServices\\Infrastructure\\Order.cs",
+              "RelativeToolTip": "OrderServices\\Infrastructure\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:34:58.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\UserServices\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "UserServices\\Service\\UserService.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\UserServices\\Service\\UserService.cs",
+              "RelativeToolTip": "UserServices\\Service\\UserService.cs",
+              "ViewState": "AgIAAD4AAAAAamZmZmYOwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:17:43.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\UserServices\\Program.cs",
+              "RelativeDocumentMoniker": "UserServices\\Program.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\UserServices\\Program.cs",
+              "RelativeToolTip": "UserServices\\Program.cs",
+              "ViewState": "AgIAABoAAACAZmZmZqYowA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:17:32.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\OrderServices\\Program.cs",
+              "RelativeDocumentMoniker": "OrderServices\\Program.cs",
+              "ToolTip": "C:\\Projects\\MicroServices\\OrderServices\\Program.cs",
+              "RelativeToolTip": "OrderServices\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:17:20.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projects\\MicroServices\\GateWay\\appsettings.json",
+              "RelativeDocumentMoniker": "GateWay\\appsettings.json",
+              "ToolTip": "C:\\Projects\\MicroServices\\GateWay\\appsettings.json",
+              "RelativeToolTip": "GateWay\\appsettings.json",
+              "ViewState": "AgIAABQAAABAzszMzAwswCIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T11:10:30.611Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

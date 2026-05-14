@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "GateWay\\GateWay.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ProductService\\ProductService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OrderServices\\OrderServices.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "UserServices\\UserServices.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
